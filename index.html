@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detras de Cada Taza - Cafe Hondureno</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Cafe Honduras</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-2">
+        <li class="nav-item"><a class="nav-link" href="#viaje">El Viaje</a></li>
+        <li class="nav-item"><a class="nav-link" href="#datos">Datos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#crisis">Noticias</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="inicio"style="background-image: url('img/cafe.webp');">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="row align-items-center min-vh-100 py-5">
+      <div class="col-lg-6">
+        <span class="hero-badge fade-up">Honduras · Origen Certificado · SHG</span>
+        <h1 class="fade-up delay-1">
+          Detras de cada taza...<br>
+          <em>El viaje del cafe<br>hondureno</em>
+        </h1>
+        <p class="lead fade-up delay-2">
+          Desde las fincas de altura de Copan, Marcala y Montecillos hasta
+          la primera sorba de tu dia — una historia de tierra, familia y fuego.
+        </p>
+        <a href="#viaje" class="btn-hero fade-up delay-3">Comenzar el Recorrido</a>
+        <div class="d-flex gap-4 mt-5 fade-up delay-4">
+          <div class="hero-stat">
+            <div class="num">6</div>
+            <small>Productor mundial</small>
+          </div>
+          <div class="hero-stat">
+            <div class="num">1,200+</div>
+            <small>Metros de altitud</small>
+          </div>
+          <div class="hero-stat">
+            <div class="num">6</div>
+            <small>Regiones cafetaleras</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="viaje">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">De la Finca a la Taza</span>
+      <h2 class="section-title">El Viaje del Grano</h2>
+      <div class="divider mx-auto"></div>
+      <p style="color:var(--texto-suave); max-width:580px; margin:0 auto; font-size:.95rem; line-height:1.75">
+        Cinco etapas transforman una pequena cereza roja en el cafe de caracter
+        que distingue a Honduras en el mundo.
+      </p>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-xl-4">
+        <div class="journey-card">
+          <span class="card-step">01</span>
+          <h3>Cosecha — El Corte</h3>
+          <p>
+            Entre octubre y marzo, familias enteras suben a las laderas de montana en Copan y Montecillos.
+            Con manos experimentadas seleccionan unicamente las cerezas en su punto exacto de madurez:
+            rojo intenso y firmes al tacto. Este proceso manual y selectivo
+            es la primera garantia de calidad en taza.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="journey-card">
+          <span class="card-step">02</span>
+          <h3>Despulpado y Fermentacion</h3>
+          <p>
+            La cereza entra a la despulpadora y una maquina retira la cascara exterior en segundos.
+            El grano, aun cubierto de miel, descansa en pilas de fermentacion entre 24 y 36 horas.
+            Aqui nace su perfil de sabor: notas citricas de limon, chocolate amargo o jazmin,
+            segun la altura y el microclima de cada finca.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="journey-card">
+          <span class="card-step">03</span>
+          <h3>Secado — Cafe Pergamino</h3>
+          <p>
+            El grano lavado se extiende sobre patios de cemento o camas africanas elevadas
+            que permiten la circulacion del aire. Bajo el sol hondureno, durante un promedio de 10 a 15 dias,
+            el grano baja su humedad hasta el 11% ideal. El resultado es el cafe pergamino,
+            listo para el siguiente capitulo de su transformacion.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="journey-card">
+          <span class="card-step">04</span>
+          <h3>El Tueste — Torrefaccion</h3>
+          <p>
+            El tostador aplica temperaturas entre 180 y 220 grados centigrados durante 10 a 15 minutos.
+            Al primer y segundo crack, los aceites esenciales emergen y la Reaccion de Maillard crea
+            cientos de compuestos aromaticos. El nivel de tueste — claro, medio u oscuro —
+            decidira que tan brillante o profundo sera el perfil final.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-4">
+        <div class="journey-card">
+          <span class="card-step">05</span>
+          <h3>La Taza — Extraccion</h3>
+          <p>
+            El grano molido, el agua al fogon y el tiempo correcto se encuentran.
+            En minutos, el sabor de las montanas hondurenas migran al interior de tu taza. 
+            Cada sorbo es un homenaje a las manos que cultivaron, cosecharon y transformaron el grano, lo que toca tus 
+            labios es el resultado de meses de trabajo de decenas de manos hondurenas.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="honduras-banner">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <span class="hn-label">Honduras en el Mundo</span>
+        <h3>El mayor productor de cafe de Centroamerica</h3>
+        <p>
+          Honduras es uno de los diez principales exportadores de cafe a nivel global.
+          Sus seis regiones — Copan, Opalaca, Montecillos, Comayagua, Agalta y El Paraiso,
+          producen cafes reconocidos en competencias internacionales de especialidad. 
+          Cada taza refleja el caracter unico de su tierra y su gente.
+        </p>
+      </div>
+      <div class="col-lg-5">
+        <div class="d-flex justify-content-around flex-wrap gap-3">
+          <div class="hn-stat-block">
+            <span class="hn-num">6</span>
+            <small>Regiones de origen</small>
+          </div>
+          <div class="hn-divider d-none d-sm-block"></div>
+          <div class="hn-stat-block">
+            <span class="hn-num">Top 10</span>
+            <small>Exportadores mundiales</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="datos">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Sabias que...</span>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="datos-strip">
+      <div class="row g-0">
+        <div class="col-sm-6 col-lg-3">
+          <div class="dato-item">
+            <span class="dato-num">8M</span>
+            <p>Sacos de 60 kg exportados anualmente por Honduras</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="dato-item">
+            <span class="dato-num">100K</span>
+            <p>Familias productoras directamente dependientes del cafe</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="dato-item">
+            <span class="dato-num">1,500m</span>
+            <p>Altitud media del cafe de Estricta Altura SHG hondureno</p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="crisis">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-7">
+        <span class="boletin-header">Boletin Cafetalero</span>
+        <h2 class="section-title">Retos de las Zonas Productoras</h2>
+        <div class="divider"></div>
+        <p style="color:var(--texto-suave); font-size:.93rem; line-height:1.75; margin:0">
+          Detras del aroma en tu taza hay una realidad compleja.
+          Las zonas productoras hondurenas enfrentan amenazas que ponen en riesgo
+          el futuro del cafe que conocemos.
+        </p>
+      </div>
+      <div class="col-lg-5 text-lg-end mt-3 mt-lg-0">
+        <span style="font-size:.7rem; letter-spacing:.15em; text-transform:uppercase; color:var(--texto-suave); opacity:.5">
+          Impacto sectorial y ambiental en las fincas de cafe 
+        </span>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <span class="noticia-tag">Crisis Laboral</span>
+          <h5>Escasez de Cortadores de Cafe</h5>
+          <p>
+            La migracion masiva hacia Estados Unidos ha reducido drasticamente la disponibilidad
+            de mano de obra en las fincas. Miles de jovenes de municipios como Marcala, La Paz
+            y Copan Ruinas antes pilares de la cosecha han abandonado el campo. Se estima
+            que en ciclos recientes hasta un 40% de los frutos maduros no pueden ser cosechados
+            por falta de cortadores, representando perdidas millonarias para pequenos productores.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <span class="noticia-tag">Enfermedad Fungal</span>
+          <h5>La Roya del Cafe — Un Enemigo Silencioso</h5>
+          <p>
+            Hemileia vastatrix, conocida como la roya, es el mayor flagelo de las plantaciones
+            hondurenas. En temporadas de alta humedad y temperatura elevada, el hongo naranja
+            devora las hojas del cafeto, reduciendo la produccion hasta en un 70% en fincas
+            no tratadas. El calentamiento climatico eleva las temperaturas en altitudes antes
+            seguras, expandiendo el rango de ataque de esta enfermedad.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <span class="noticia-tag">Broca del Cafe</span>
+          <h5>El Insecto que Perfora el Futuro</h5>
+          <p>
+            Hypothenemus hampei, la broca del cafe, taladra el grano directamente en el arbol,
+            dejando un defecto que contamina lotes completos. A diferencia de la roya, la broca
+            actua desde dentro y su presencia es dificil de detectar antes de la cosecha.
+            Con el aumento de temperaturas, su ciclo reproductivo se acelera y sube a altitudes
+            antes inhabitables para el insecto.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <span class="noticia-tag">Economia del Productor</span>
+          <h5>Precios Volatiles y Deuda del Pequeño Agricultor</h5>
+          <p>
+            El precio del cafe en la Bolsa de Nueva York fluctua de forma impredecible,
+            dejando al pequeno productor que vende en quintales a merced de especuladores
+            internacionales. Cuando el precio cae, muchos no cubren ni los costos de produccion.
+            El acceso limitado al credito formal empuja a familias cafetaleras a ciclos de
+            endeudamiento dificiles de romper.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="noticia-card">
+          <span class="noticia-tag">Relevo Generacional</span>
+          <h5>Quien Cultivara el Cafe del Futuro</h5>
+          <p>
+            La edad promedio del productor cafetalero hondureno supera los 50 años. Los hijos
+            de los caficultores prefieren la ciudad o la migracion antes que heredar una finca
+            que perciben como poco rentable. Sin programas solidos de relevo generacional,
+            innovacion tecnologica y mejora de ingresos, el conocimiento ancestral del cultivo
+            de cafe de altura podria desaparecer en pocas decadas.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cintillo-ihcafe">
+      <div class="row align-items-center g-3">
+        <div class="col-md-8">
+          <p>
+            <strong>IHCAFE (Instituto Hondureno del Cafe)</strong> trabaja junto a productores en
+            programas de renovacion de cafetales, asistencia tecnica y acceso a variedades resistentes
+            a la roya. Apoyar el cafe de especialidad hondureno es tambien apoyar la sostenibilidad
+            de cientos de comunidades rurales.
+          </p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="https://www.ihcafe.hn" target="_blank" class="btn-ihcafe">Conocer IHCAFE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="row g-5 mb-4">
+      <div class="col-lg-4">
+        <div class="footer-brand mb-2">Cafe Honduras</div>
+        <p class="footer-text">
+          Una exploracion del proceso cafetalero hondureno, desde las fincas 
+          hasta la primera taza del dia. Hecho con respeto por cada
+          mano que toca el grano.
+        </p>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <p class="footer-heading">El Viaje</p>
+        <div class="d-flex flex-column gap-2">
+          <a href="#viaje" class="footer-link">La Cosecha</a>
+          <a href="#viaje" class="footer-link">Despulpado</a>
+          <a href="#viaje" class="footer-link">Secado</a>
+          <a href="#viaje" class="footer-link">El Tueste</a>
+          <a href="#viaje" class="footer-link">La Taza</a>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <p class="footer-heading">Regiones Cafetaleras</p>
+        <p class="footer-text">
+          Copan · Intibuca · Montecillos
+          Comayagua · Lempira · El Paraiso
+        </p>
+        <p class="footer-text mt-2">
+          Cada region aporta un perfil de sabor unico, resultado de su altitud,
+          microclima y el trabajo de sus familias productoras.
+        </p>
+      </div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <p class="footer-copy mb-0">2026 Cafe Honduras.</p>
+      <p class="footer-copy mb-0">Hecho con respeto por el productor.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
